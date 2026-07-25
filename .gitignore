@@ -1,0 +1,17 @@
+# Python / Byte-compiled
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# ML Model Weights (Excluded due to size)
+*.pth
+*.pt
+*.safetensors
+*.bin
+
+# Large datasets / audio files
+*.wav
+*.parquet
+*.csv
+data/

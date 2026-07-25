@@ -1,0 +1,16 @@
+Лабораторна №4 
+Загальні правила 
+-	Здача роботи зараховується через заповнення та надсилання Google Form: https://forms.gle/ub7hEJRgr4UBxY2W9  
+ впливати на фінальну оцінку, проте лектор може додатково поставити теоретичні питання 
+ 
+Завдання 
+Імплементувати модель генерації мовлення на основі LM моделі 
+1.	Доробити gptTTS з ноутбуку Модуля 5 Лекція 2 https://github.com/VSydorskyy/ucu_audio_processing_course/blob/main/Module_5/Lecture_2/llm_tts.ipynb
+2.	Створити тренувальний пайплайн використовуючи pytorch та pytorch-lightning 
+3.	Оптимізувати модель на LJ Speech датасеті https://www.kaggle.com/datasets/mathurinache/the-lj-speech-dataset
+4.	Заінференсити модель з різними підходами семплінгу на вибірці текстів 
+a.	Тексти можна взяти з відкритих даних або ж згенерувати LLM-кою 
+5.	Обрахувати метрики, які були використані в xTTS статті https://arxiv.org/pdf/2406.04904
+a.	CER 
+b.	UTMOS 
+c.	SECS 
